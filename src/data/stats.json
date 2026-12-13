@@ -1,16 +1,16 @@
 {
   "generated": "2026-12-01T19:41:47.280Z",
   "claudeVersion": "2.1.333",
-  "total": 9043,
-  "warnings": 4713,
-  "repos": 4453,
+  "total": 9054,
+  "warnings": 4717,
+  "repos": 4463,
   "byCategory": {
-    "agents": 582,
-    "interface": 1680,
-    "safety": 1025,
-    "other": 1982,
-    "memory": 745,
-    "usage": 1966,
+    "agents": 584,
+    "interface": 1684,
+    "safety": 1026,
+    "other": 1983,
+    "memory": 746,
+    "usage": 1968,
     "git": 784,
     "fun": 279
   }
