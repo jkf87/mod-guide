@@ -10404,5 +10404,11 @@
  "A Claude Code mod: watch every session and its agents as characters on an RTS-style map, in 12 dimensions": "Claude Code Mod：以 RTS 风格地图上的角色形式，在 12 个维度中观察每个会话及其代理。",
  "Bring your colleagues with you :)) A pixel-art office beside your chat: a crew of fifteen runs your session, every subagent gets a desk, and a live log says in plain words what is happening and roughly when it will be done.": "带上你的同事一起吧 :)) 聊天旁边有一间像素风办公室：十五人的团队负责运行你的会话，每个子代理都有一张办公桌，实时日志会用通俗的话告诉你正在发生什么以及大约何时完成。",
  "Free Claude Code status line and mod: 5-hour and weekly usage and reset times, model and folder. Local only, sends nothing.": "免费的 Claude Code 状态栏和 Mod：显示 5 小时和每周用量、重置时间、模型和文件夹。仅在本地运行，不发送任何数据。",
- "Interview practice in Claude Code from Prep Room: questions in AI-assisted engineering, system design and coding, set up as files in your project. Run the examples on your own machine, practice an assisted round with Claude, and take your…": "来自 Prep Room 的 Claude Code 面试练习：AI 辅助工程、系统设计和编码方面的题目，以文件形式放在你的项目中。在自己的机器上运行示例，与 Claude 练习辅助环节，并亲自作答…"
+ "Interview practice in Claude Code from Prep Room: questions in AI-assisted engineering, system design and coding, set up as files in your project. Run the examples on your own machine, practice an assisted round with Claude, and take your…": "来自 Prep Room 的 Claude Code 面试练习：AI 辅助工程、系统设计和编码方面的题目，以文件形式放在你的项目中。在自己的机器上运行示例，与 Claude 练习辅助环节，并亲自作答…",
+ "Switch the logged-in account of a config dir by swapping credentials profile files.": "通过切换凭据配置文件,更换配置目录中已登录的账号。",
+ "Inspect and control Android apps through explicit, bounded ADB actions.": "通过明确且有边界的 ADB 操作来检查和控制 Android 应用。",
+ "Live status of a Bambu Lab printer on your LAN: job, temperatures, AMS slots, in a side panel, the status line and tools for Claude. It also reads Bambu Studio presets, inspects 3MF files and slices models locally (writes only to the…": "实时显示局域网内 Bambu Lab 打印机的状态:任务、温度、AMS 槽位,可在侧边栏、状态栏中查看,并为 Claude 提供工具。还能读取 Bambu Studio 预设、检查 3MF 文件,并在本地对模型切片(仅写入…",
+ "One status line above the prompt: repo and branch, model and effort, context, 5-hour and 7-day plan usage, session cost.": "提示符上方的一行状态栏:仓库和分支、模型和 effort、上下文、5 小时和 7 天的套餐用量、会话费用。",
+ "Launch Claude Code sessions in terminal tabs, keep a shared registry of who holds which scope, and let them reach each other.": "在终端标签页中启动 Claude Code 会话,通过共享注册表记录谁持有哪个范围,并让会话之间互相联系。",
+ "Dated reminders Claude keeps in context until done: once a day, per project or global, with lead time, recurrence, a side panel and a status line.": "带日期的提醒会一直保留在 Claude 的上下文中,直到完成:每天一次,按项目或全局设置,支持提前量、重复、侧边栏和状态栏。"
 }
