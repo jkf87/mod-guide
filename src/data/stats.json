@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T14:49:45.933Z",
-  "claudeVersion": "2.1.348",
-  "total": 9095,
-  "warnings": 4510,
-  "repos": 4498,
+  "generated": "2026-12-17T12:08:14.127Z",
+  "claudeVersion": "2.1.351",
+  "total": 9240,
+  "warnings": 4602,
+  "repos": 4574,
   "byCategory": {
-    "agents": 596,
-    "interface": 1701,
-    "safety": 1032,
-    "other": 1987,
-    "memory": 738,
-    "usage": 1973,
-    "git": 784,
+    "agents": 604,
+    "interface": 1732,
+    "safety": 1047,
+    "other": 2021,
+    "memory": 748,
+    "usage": 2006,
+    "git": 798,
     "fun": 284
   }
 }
