@@ -66,7 +66,11 @@ const cacheFile = lang => path.join('scripts', 'cache', `desc-${lang}.json`)
 const readCache = lang => (fs.existsSync(cacheFile(lang)) ? JSON.parse(fs.readFileSync(cacheFile(lang), 'utf8')) : {})
 
 if (exportFile) {
-  const pending = Object.fromEntries(wanted.map(lang => [lang, texts.filter(t => !readCache(lang)[t])]))
+  // 캐시 파일은 하나에 3~4MB다. 문장마다 읽지 않고 언어마다 한 번만 읽는다
+  const pending = Object.fromEntries(wanted.map(lang => {
+    const cache = readCache(lang)
+    return [lang, texts.filter(t => !cache[t])]
+  }))
   fs.writeFileSync(exportFile, JSON.stringify(pending, null, 1))
   console.log(Object.entries(pending).map(([l, list]) => `${l}: ${list.length}`).join(', '))
   process.exit(0)
