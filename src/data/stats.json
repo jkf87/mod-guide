@@ -1,11 +1,11 @@
 {
   "generated": "2026-12-28T09:47:24.983Z",
   "claudeVersion": "2.1.358",
-  "total": 9838,
-  "warnings": 4866,
-  "repos": 4871,
+  "total": 9839,
+  "warnings": 4867,
+  "repos": 4872,
   "byCategory": {
-    "agents": 647,
+    "agents": 648,
     "interface": 1843,
     "safety": 1101,
     "other": 2191,
